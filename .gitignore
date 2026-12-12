@@ -1,0 +1,4 @@
+# Copied in by copy-vectors.sh from the Python SDK. Not duplicated in the
+# repo: two copies of the golden vectors would drift, and the whole point is
+# that every implementation is pinned to the same bytes.
+testdata/
